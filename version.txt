@@ -1,0 +1,4 @@
+version=1.0.82
+exe=https://github.com/OLProducciones/juegos/releases/download/v1.0.82/baloncesto3.8.exe
+md5=70c772f01c2a755852276712fa395763
+tamano=717824
